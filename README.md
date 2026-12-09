@@ -26,9 +26,7 @@ Lenguaje: C#
 Paquetes principales: TextMesh Pro, Unity UI (uGUI), Physics 3D, Particle System, Audio.
 
 
-
-Estructura del proyecto
-text
+```
 Assets/
 ├── Scenes/
 │   ├── mainMenu.unity              # Menú principal y selector de personajes
@@ -48,15 +46,16 @@ Assets/
 │   ├── menuController.cs           # Lógica del menú principal y selección de personaje
 │   └── BombColission.cs            # Acciones de reinicio y retorno al menú tras Game Over
 └── _Scripts/                       # Scripts base del prototipo inicial
+```
 
 
 
-
+```
 Escenas incluidas en Build Settings
 Assets/Scenes/mainMenu.unity — Menú de inicio y selección de personaje.
 Assets/Challenge 3/Challenge 3.unity — Escena jugable principal.
 Assets/Scenes/Prototype 3.unity — Escena prototipo base.
-
+```
 
 
 Créditos y assets utilizados
